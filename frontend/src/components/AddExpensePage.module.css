@@ -1,0 +1,24 @@
+.page {
+  max-width: 560px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1.5rem;
+}
+
+.status {
+  text-align: center;
+  margin-top: 3rem;
+  color: #64748b;
+}
+
+.error {
+  text-align: center;
+  margin-top: 3rem;
+  color: #dc2626;
+}

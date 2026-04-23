@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/extract_files.py frontend_output.md)",
+      "Read(//Users/nate/src/ai-fullstack-project/**)",
+      "Bash(python3 scripts/extract_files.py prompts/frontend_output.md)",
+      "Bash(gh auth:*)"
+    ]
+  }
+}

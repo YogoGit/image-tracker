@@ -1,0 +1,17 @@
+.page {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.status {
+  text-align: center;
+  color: #888;
+  margin-top: 3rem;
+}
+
+.error {
+  text-align: center;
+  color: #e05252;
+  margin-top: 3rem;
+}

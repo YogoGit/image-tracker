@@ -1,0 +1,52 @@
+.bar {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.input,
+.select {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  background-color: #fff;
+  color: #1e293b;
+}
+
+.input:focus,
+.select:focus {
+  outline: 2px solid #38bdf8;
+  outline-offset: 1px;
+}
+
+.clearButton {
+  padding: 0.4rem 0.9rem;
+  background-color: #e2e8f0;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  color: #334155;
+  transition: background-color 0.15s;
+}
+
+.clearButton:hover {
+  background-color: #cbd5e1;
+}

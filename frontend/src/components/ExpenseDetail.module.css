@@ -1,0 +1,98 @@
+.card {
+  background-color: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.category {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  border-radius: 99px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.amount {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.details {
+  margin: 0 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.detailRow {
+  display: flex;
+  gap: 1rem;
+}
+
+.dt {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #64748b;
+  min-width: 6rem;
+}
+
+.dd {
+  font-size: 0.9rem;
+  color: #1e293b;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.backButton {
+  background: none;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.875rem;
+  color: #475569;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.backButton:hover {
+  background-color: #f1f5f9;
+}
+
+.editLink {
+  padding: 0.4rem 0.85rem;
+  background-color: #0284c7;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background-color 0.15s;
+}
+
+.editLink:hover {
+  background-color: #0369a1;
+}

@@ -1,0 +1,77 @@
+.card {
+  background: #1e1e32;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.imageLink {
+  display: block;
+  height: 180px;
+  overflow: hidden;
+}
+
+.thumbnail {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.body {
+  padding: 0.75rem 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex: 1;
+}
+
+.title {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.title:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.tag {
+  background: #3a3a5e;
+  color: #aaa;
+  border-radius: 999px;
+  padding: 0.15rem 0.55rem;
+  font-size: 0.75rem;
+}
+
+.deleteBtn {
+  margin-top: auto;
+  padding: 0.35rem 0.75rem;
+  background: transparent;
+  border: 1px solid #c0392b;
+  color: #e05252;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  align-self: flex-start;
+  transition: background 0.15s;
+}
+
+.deleteBtn:hover {
+  background: #c0392b;
+  color: #fff;
+}

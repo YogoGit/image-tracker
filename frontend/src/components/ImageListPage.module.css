@@ -1,0 +1,26 @@
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.status {
+  text-align: center;
+  color: #888;
+  margin-top: 3rem;
+}
+
+.error {
+  text-align: center;
+  color: #e05252;
+  margin-top: 3rem;
+}
