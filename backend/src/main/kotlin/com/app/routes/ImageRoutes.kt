@@ -110,7 +110,7 @@ fun Application.imageRoutes() {
                             updatedAt = now
                         )
                     }
-                    call.respond(HttpStatusCode.OK, image)
+                    call.respond(HttpStatusCode.Created, image)
                 } catch (e: Exception) {
                     call.respond(HttpStatusCode.InternalServerError, ErrorResponse("Unexpected error: ${e.message}"))
                 }

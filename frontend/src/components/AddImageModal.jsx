@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import PropTypes from 'prop-types'
 import { createImage } from '../services/api'
 import styles from './AddImageModal.module.css'
@@ -10,6 +10,16 @@ export default function AddImageModal({ open, onClose, onCreated }) {
   const [tagsInput, setTagsInput] = useState('')
   const [error, setError] = useState(null)
   const [saving, setSaving] = useState(false)
+
+  useEffect(() => {
+    if (open) {
+      setTitle('')
+      setUrl('')
+      setDescription('')
+      setTagsInput('')
+      setError(null)
+    }
+  }, [open])
 
   if (!open) return null
 
